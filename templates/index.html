@@ -1,0 +1,229 @@
+{% extends "base.html" %}
+
+{% block title %}Home • YourBrand{% endblock %}
+
+{% block content %}
+  <!-- 1) Hero -->
+  <section class="section hero-banner" id="hero" aria-label="Hero">
+    <div class="section-label">Home</div>
+    <div class="hero-bg"
+         style="background-image:url('https://images.unsplash.com/photo-1551434678-e076c223a692?q=80&w=1920&auto=format&fit=crop');"></div>
+
+    <div class="container position-relative">
+      <div class="row align-items-center min-vh-100">
+        <div class="col-lg-7">
+          <h1 class="display-4 fw-bold wow animate__animated animate__fadeInUp" data-wow-delay="0.1s">
+            Build brands people choose.
+          </h1>
+          <p class="lead mt-4 wow animate__animated animate__fadeInUp" data-wow-delay="0.25s">
+            We blend strategy, design, and performance to launch and grow digital experiences that convert.
+          </p>
+          <div class="hero-cta wow animate__animated animate__fadeInUp" data-wow-delay="0.4s">
+            <a class="btn btn-light btn-lg rounded-pill px-4" href="#client-engagement">Explore</a>
+          </div>
+        </div>
+
+        <div class="col-lg-5 d-none d-lg-block">
+          <svg viewBox="0 0 1018 803" class="hero-lines wow animate__animated animate__fadeIn" data-wow-delay="0.5s" aria-hidden="true">
+            <line x1="100" y1="100" x2="400" y2="100"></line>
+            <line x1="400" y1="100" x2="400" y2="400"></line>
+            <line x1="400" y1="400" x2="650" y2="400"></line>
+            <line x1="650" y1="400" x2="900" y2="700"></line>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2) Client Engagement -->
+  <section class="section client-engagement setbg" id="client-engagement" aria-label="Client Engagement"
+           style="background-image:url('https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?q=80&w=1920&auto=format&fit=crop');">
+    <div class="section-label">Client Engagement</div>
+    <div class="container-xl py-5 min-vh-100 d-flex align-items-center">
+      <div class="row align-items-center w-100">
+        <div class="col-xl-6 d-xl-none mb-4">
+          <img class="img-fluid w-100 rounded-4 shadow" alt="Team collaboration"
+               src="https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?q=80&w=1600&auto=format&fit=crop">
+        </div>
+
+        <div class="col-xl-6 wow animate__animated animate__fadeInRight">
+          <div class="discription-wrap">
+            <h2 class="fw-semibold">Every engagement is purpose-built.</h2>
+            <p class="mt-4">
+              We staff cross-functional teams with the right blend of strategists and specialists to meet your exact
+              goals—fast, focused, and accountable from discovery to launch.
+            </p>
+            <ul class="mt-3 mb-0">
+              <li>Discovery sprints and opportunity mapping</li>
+              <li>Roadmaps tied to measurable outcomes</li>
+              <li>Weekly demos, monthly reviews, shared dashboards</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="col-xl-6 d-none d-xl-block">
+          <img class="img-fluid w-100 rounded-4 shadow" alt="Workshop and planning"
+               src="https://images.unsplash.com/photo-1554774853-b415df9eeb92?q=80&w=1600&auto=format&fit=crop">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3) About -->
+  <section class="section" id="about" aria-label="About">
+    <div class="section-label">About</div>
+    <div class="container min-vh-100 d-flex align-items-center py-5">
+      <div class="row justify-content-center">
+        <div class="col-lg-9 text-center">
+          <h2 class="display-6 fw-bold mb-3 wow animate__animated animate__fadeInUp">About Us</h2>
+          <p class="lead text-muted wow animate__animated animate__fadeInUp" data-wow-delay="0.1s">
+            We’re a tight, senior team across strategy, design, and growth. We care about momentum,
+            clarity, and outcomes—not busywork.
+          </p>
+
+          <div class="row g-4 mt-4">
+            <div class="col-md-4">
+              <div class="p-4 rounded-4 border h-100 wow animate__animated animate__fadeInUp" data-wow-delay="0.15s">
+                <div class="mb-2"><i class="fa-solid fa-compass"></i></div>
+                <h6 class="fw-semibold mb-2">Principled Strategy</h6>
+                <p class="mb-0 text-muted">Structured discovery, clear bets, and measurable KPIs.</p>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="p-4 rounded-4 border h-100 wow animate__animated animate__fadeInUp" data-wow-delay="0.25s">
+                <div class="mb-2"><i class="fa-solid fa-palette"></i></div>
+                <h6 class="fw-semibold mb-2">Intentional Design</h6>
+                <p class="mb-0 text-muted">Systems, not one-offs. Accessible, fast, and on-brand.</p>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="p-4 rounded-4 border h-100 wow animate__animated animate__fadeInUp" data-wow-delay="0.35s">
+                <div class="mb-2"><i class="fa-solid fa-rocket"></i></div>
+                <h6 class="fw-semibold mb-2">Performance DNA</h6>
+                <p class="mb-0 text-muted">Hypothesis → test → learn → scale—repeat.</p>
+              </div>
+            </div>
+          </div>
+
+          <img class="img-fluid rounded-4 shadow mt-5" alt="Studio"
+               src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=1600&auto=format&fit=crop">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4) Services -->
+  <section class="section" id="services" aria-label="Services" style="background:#0e0f13;">
+    <div class="section-label">Services</div>
+    <div class="container min-vh-100 d-flex align-items-center py-5">
+      <div class="row align-items-stretch w-100">
+        <div class="col-lg-4 mb-4 mb-lg-0">
+          <h2 class="display-6 fw-bold text-white mb-3 wow animate__animated animate__fadeInUp">Services</h2>
+          <p class="text-white-50 wow animate__animated animate__fadeInUp" data-wow-delay="0.1s">
+            Modular, outcomes-driven services. Start small or go end-to-end.
+          </p>
+          <a href="#contact" class="btn btn-light rounded-pill mt-3 wow animate__animated animate__fadeInUp" data-wow-delay="0.2s">Let’s talk</a>
+        </div>
+        <div class="col-lg-8">
+          <div class="row g-4">
+            {% set svc = [
+              ('Brand Strategy','Research, positioning, identity, guidelines.','fa-sitemap'),
+              ('Web & Product','Design systems, UX/UI, front-end builds.','fa-laptop-code'),
+              ('Content & Creative','Campaigns, video, copy, socials.','fa-pen-nib'),
+              ('Performance Marketing','SEO, paid, CRO, lifecycle.','fa-chart-line'),
+              ('Analytics & Data','Tracking, dashboards, experimentation.','fa-chart-pie'),
+              ('Engineering','Headless CMS, integrations, automations.','fa-gears')
+            ] %}
+            {% for title, desc, icon in svc %}
+            <div class="col-md-6">
+              <div class="p-4 rounded-4 h-100 bg-white bg-opacity-10 border border-light border-opacity-25 text-white wow animate__animated animate__fadeInUp" style="backdrop-filter: blur(6px);" data-wow-delay="{{ 0.05 * loop.index }}s">
+                <div class="mb-2"><i class="fa-solid {{ icon }}"></i></div>
+                <h6 class="fw-semibold mb-1">{{ title }}</h6>
+                <p class="mb-0 text-white-50">{{ desc }}</p>
+              </div>
+            </div>
+            {% endfor %}
+          </div>
+          <img class="img-fluid rounded-4 shadow mt-4" alt="Design and code preview"
+               src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1600&auto=format&fit=crop">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5) Work (Case Studies) -->
+  <section class="section" id="work" aria-label="Work">
+    <div class="section-label">Work</div>
+    <div class="container min-vh-100 d-flex align-items-center py-5">
+      <div class="w-100">
+        <div class="text-center mb-5">
+          <h2 class="display-6 fw-bold wow animate__animated animate__fadeInUp">Selected Work</h2>
+          <p class="text-muted wow animate__animated animate__fadeInUp" data-wow-delay="0.1s">A few projects that moved the needle.</p>
+        </div>
+
+        <div class="row g-4">
+          {% set work = [
+            ('Growth Site Redesign','UX overhaul and design system grew demo signups by 36%.','https://images.unsplash.com/photo-1522542550221-31fd19575a2d?q=80&w=1600&auto=format&fit=crop'),
+            ('Performance Revamp','Full-funnel paid + lifecycle reduced CAC by 22%.','https://images.unsplash.com/photo-1553877522-43269d4ea984?q=80&w=1600&auto=format&fit=crop'),
+            ('Brand Refresh','Identity, guidelines, and go-to-market for a Series B startup.','https://images.unsplash.com/photo-1529336953121-a45a56864c7a?q=80&w=1600&auto=format&fit=crop')
+          ] %}
+          {% for title, desc, img in work %}
+          <div class="col-md-4">
+            <div class="card h-100 rounded-4 shadow-sm overflow-hidden wow animate__animated animate__fadeInUp" data-wow-delay="{{ 0.05 * loop.index }}s">
+              <img src="{{ img }}" class="card-img-top" alt="{{ title }}">
+              <div class="card-body">
+                <h6 class="fw-semibold">{{ title }}</h6>
+                <p class="text-muted mb-0">{{ desc }}</p>
+              </div>
+            </div>
+          </div>
+          {% endfor %}
+        </div>
+
+        <div class="text-center mt-4">
+          <a href="#contact" class="btn btn-outline-dark rounded-pill px-4">Start a project</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6) Contact CTA -->
+  <section class="section" id="contact" aria-label="Contact" style="background:linear-gradient(120deg,#0e0f13,#1b1f27);">
+    <div class="section-label">Contact</div>
+    <div class="container min-vh-100 d-flex align-items-center py-5">
+      <div class="row justify-content-center w-100">
+        <div class="col-lg-8 text-center text-white">
+          <h2 class="display-6 fw-bold mb-3 wow animate__animated animate__fadeInUp">Let’s build something great</h2>
+          <p class="lead text-white-50 wow animate__animated animate__fadeInUp" data-wow-delay="0.1s">
+            Tell us about your goals and we’ll propose a focused path forward—no fluff.
+          </p>
+
+          <form class="row g-2 justify-content-center mt-4 wow animate__animated animate__fadeInUp" data-wow-delay="0.2s" onsubmit="return false;">
+            <div class="col-md-4">
+              <input type="text" class="form-control form-control-lg rounded-pill" placeholder="Your name" aria-label="Your name">
+            </div>
+            <div class="col-md-4">
+              <input type="email" class="form-control form-control-lg rounded-pill" placeholder="Email" aria-label="Email">
+            </div>
+            <div class="col-md-2 d-grid">
+              <button class="btn btn-light btn-lg rounded-pill">Send</button>
+            </div>
+          </form>
+
+          <p class="small text-white-50 mt-3">Prefer email? <a href="mailto:hello@yourbrand.com" class="link-light">hello@yourbrand.com</a></p>
+
+          <img class="img-fluid rounded-4 shadow mt-4" alt="Team discussion"
+               src="https://images.unsplash.com/photo-1492724441997-5dc865305da7?q=80&w=1600&auto=format&fit=crop">
+        </div>
+      </div>
+    </div>
+  </section>
+{% endblock %}
+
+{% block scripts %}
+<script>
+  // Footer year helper
+  const y = document.getElementById("year");
+  if (y) y.textContent = new Date().getFullYear();
+</script>
+{% endblock %}
